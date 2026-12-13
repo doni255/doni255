@@ -1,6 +1,6 @@
 ---
 
-## 📫 How to reach me
+### 📫 How to reach me
 
 - X (Twitter): [Twitter](https://x.com/donichin999)  
 - LinkedIn: [LinkedIn](https://linkedin.com/in/donichin9)  
