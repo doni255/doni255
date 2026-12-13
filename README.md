@@ -1,12 +1,3 @@
----
-
-### 📫 How to reach me
-
-- X (Twitter): [Twitter](https://x.com/donichin999)  
-- LinkedIn: [LinkedIn](https://linkedin.com/in/donichin9)  
-
----
-
 ## 💻 Main Tech Stack
 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
